@@ -1,5 +1,7 @@
 * 2x rallonge
-* 1x switch **AIF-100811-008**
+* 1x switch
+* * AIF-100811-008
+* * AIF-100811-018
 * 1x NUC **AIF-101102**
 * 1x access point **AIF-AP-014**
 * 2x disques externes
