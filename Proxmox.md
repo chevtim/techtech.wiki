@@ -28,6 +28,10 @@ d. DNS Server: 127.0.0.1
 
 ## Créer un serveur
 1. Charger l'image ISO
+* Dans le menu de droite, aller dans local et "ISO images" puis "upload" pour charger une image ISO
+![image](https://github.com/user-attachments/assets/3e237868-7b2f-4adb-a20d-ddd8ad0c68a0)
+
+
 2. Dans la partie du menu à droite, cliquer sur le bouton "Créer une VM"
 ![image](https://github.com/user-attachments/assets/4275e99a-a898-454e-a5c9-67b1ac4971f0)
 
