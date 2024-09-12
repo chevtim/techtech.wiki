@@ -34,6 +34,8 @@ d. DNS Server: 127.0.0.1
 
 2. Dans la partie du menu à droite, cliquer sur le bouton "Créer une VM"
 ![image](https://github.com/user-attachments/assets/4275e99a-a898-454e-a5c9-67b1ac4971f0)
+![image](https://github.com/user-attachments/assets/13c4ca5e-c6d7-45cd-8480-57b1ce443345)
+
 
 3.	Onglet général
 * Nom: Ajouter le nom de la vm, par exemple, SRV-DOM
