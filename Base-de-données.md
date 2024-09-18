@@ -8,5 +8,5 @@
 1. Dans le dossier décompresser aller sur l'application en question
 2. les installations vont commencer 
 3. Pour le sql developer faites **non** 
-![image](https://github.com/user-attachments/assets/b214adc1-5505-4009-894b-2bae1a733df9)
+> ![image](https://github.com/user-attachments/assets/b214adc1-5505-4009-894b-2bae1a733df9)
 
