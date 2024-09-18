@@ -19,4 +19,4 @@ on peut essayer de trouver le service qui ne marche pas en faisant sudo `systemc
 
 
 et on peut voir ici que c'est quand même le service sssd qui ne fonctionne pas. On va donc essayer de les redémarrer:
-``sudo systemctl restart *nom du service" restart``
+``sudo systemctl *nom du service" restart``
