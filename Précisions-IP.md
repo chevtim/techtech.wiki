@@ -22,8 +22,9 @@
 # proxmoxhyperv
 - 192.168.6.20
 
+# TECHCLIENT
+- 192.168.6.29
+
 # SRV-WEB-1
 - 192.168.6.42
 
-# TECHCLIENT
-- 192.168.6.45
