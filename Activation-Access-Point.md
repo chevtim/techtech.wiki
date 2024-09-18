@@ -1,5 +1,5 @@
 # Point d'accès (routeur)
-* Pour l’activer il faut aller dans network > wirless > SSID  et ensuite vous pouvez modifier votre nom du wifi dans : ESSID et ensuite pour lui atribuer un nom.
+* Pour l’activer il faut aller dans network > wireless > SSID  et ensuite vous pouvez modifier votre nom du wifi dans : ESSID et ensuite pour lui atribuer un nom.
 * Quand votre wifi est activé vous pouvez lui ajoutér un mot de passe avec l’onglet « wirless security » et a l’intérieur choisir l’encryption et lui mettre l’encryption **WPA2-PSK**
 
 # Point d'accès
