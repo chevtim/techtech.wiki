@@ -1,4 +1,4 @@
-A chaque fois qu'il y a un problème sur linux, c'est avec ces commandes qu'on va commencer:
+A chaque fois qu'il y a un problème sur linux, c'est avec cette commande qu'on va commencer:
 
 - `history`
 pour voir les anciennes commandes qu'on a pu faire
