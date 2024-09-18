@@ -1,5 +1,5 @@
 # TechTech
-* Table des matières
+## Table des matières
 * Précisions	
 * Proxmox	
 * Informations d’accès	
