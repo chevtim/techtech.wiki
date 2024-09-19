@@ -42,7 +42,11 @@
 8. Sélectionnez tous les objets.
 9. Cliquez sur Terminer pour finaliser la connexion.
 
+# Peuplement de la Base de données
+1. Aller dans le SQL PLus 
+2. Peuplé avec le script qui se trouve dans le dossier partagée
 
+Réalisé par Undarmaa
 
 
 
