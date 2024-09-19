@@ -1,1 +1,1 @@
-Yaiza Louzan - Undarmaa Tserendorj - Timéo Chevalier
+Undarmaa Tserendorj
