@@ -44,6 +44,15 @@
 
 # Peuplement de la Base de données
 1. Aller dans le SQL PLus 
+2. Connectez-vous en sys/Admlocal1@192.168.1.3/XEPDB1 as sysdba
+3. Créer d'abord un utilisateur techtech pour mettre tout dedans
+> CREATE USER techtech IDENTIFIED BY techtech;
+> GRANT CONNECT, RESOURCE TO techtech;
+> ALTER USER techtech QUOTA UNLIMITED ON users;
+
+
+
+
 2. Peuplé avec le script qui se trouve dans le dossier partagée
 
 
