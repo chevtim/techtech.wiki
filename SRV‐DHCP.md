@@ -1,6 +1,6 @@
 # Installation rôle DHCP
 1.	Ouvrir le Gestionnaire de Serveur
-* Connectez-vous au serveur Windows Server.
+*  Connectez-vous au serveur Windows Server.
 * Ouvrez le Gestionnaire de serveur depuis le menu Démarrer ou en utilisant l'icône sur la barre des tâches.
 2.	Ajouter un Rôle
 * Dans le Gestionnaire de serveur, cliquez sur Ajouter des rôles et fonctionnalités.
@@ -34,4 +34,6 @@
 * Activer le Scope :
 * * Choisissez Oui, je souhaite activer ce scope maintenant. Cliquez sur Suivant, puis sur Terminer.
 
+
+Réalisé par Undarmaa
 
