@@ -46,6 +46,10 @@
 1. Aller dans le SQL PLus 
 2. Peuplé avec le script qui se trouve dans le dossier partagée
 
+
+
+
+
 Réalisé par Undarmaa
 
 
