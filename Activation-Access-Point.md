@@ -10,5 +10,6 @@
 - Ip : 192.168.6.10	
 - Subnet mask : 255.255.255.0
 - Gateway :192.168.6.2
+
 Réalisé par Timéo
 
