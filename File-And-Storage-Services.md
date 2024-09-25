@@ -23,9 +23,7 @@
 5. Ajouter les groupes et mettez les permission.
 > ![image](https://github.com/user-attachments/assets/89ffb505-8e70-4a15-8b07-99d33738825e)
 
-
-Réalisé par Undarmaa
-
+# Tableau des permissions
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -38,7 +36,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/chevtim/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/chevtim/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\,";
 	mso-displayed-thousand-separator:" ";}
@@ -118,7 +116,7 @@ td
 	{background:#8ED973;
 	mso-pattern:black none;}
 -->
-</style>
+
 </head>
 
 <body link="#467886" vlink="#96607D">
@@ -140,6 +138,8 @@ SUID | S = SELECT | U = UPDATE | I = INSERT | D = DELETE |   |  
 </body>
 
 </html>
+
+Réalisé par Undarmaa
 
 
 
