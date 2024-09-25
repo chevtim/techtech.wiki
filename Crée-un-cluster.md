@@ -10,3 +10,5 @@
 2. Allée crée un cluster sur un des hyperviseurs 
 3. Sur le cluster il y a un texte incompressible et dans l’autre interface il faut le copier collée pour le joindre 
 
+réalisée par Timéo
+
