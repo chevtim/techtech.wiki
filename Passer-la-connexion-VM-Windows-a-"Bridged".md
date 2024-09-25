@@ -12,4 +12,4 @@
 
 o	Dans « bridged to » choisir la carte physique (-> Souvent où il y a marqué "USB")
 
-Réalisé
+Réalisé par Yaiza
