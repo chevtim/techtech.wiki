@@ -11,9 +11,10 @@
 3. Clic droit sur **"Drivers"** et cliquer sur **"Add Driver"**
 4. Cochez x64 pour le processeur
 5. Dans la page Printer Driver Sélection appuyez sur **Windows update**
+6. Appuyez sur **next**
+7. Finalisez l'installation
 
-
-Réalisé par Undarmaa et Yaiza
+Réalisé par Undarmaa et Yaiza   
 
 
 
