@@ -1,4 +1,4 @@
-# Crée d’un cluster
+# Créer un cluster
 
 ## Information : 
 - Mdp : Admlocal1
@@ -7,8 +7,8 @@
 
 ## Installation 
 1. Avoir 2 micro-serveurs avec Proxmox Virtual Environnement 
-2. Allée crée un cluster sur un des hyperviseurs 
-3. Sur le cluster il y a un texte incompressible et dans l’autre interface il faut le copier collée pour le joindre 
+2. Aller créer un cluster sur un des hyperviseurs 
+3. Sur le cluster, il y a un texte incompressible et dans l’autre interface, il faut le copier collée pour le joindre. 
 
-réalisée par Timéo
+Réalisé par Timéo
 
