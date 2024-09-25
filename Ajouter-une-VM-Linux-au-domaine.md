@@ -47,3 +47,5 @@ Pour commencer, dans l’application Linux « Network Connections » on va entre
 ![image](https://github.com/user-attachments/assets/8ed19c1e-cc37-47b9-b14c-02589822b7a5)
 
 **Voilà, notre utilisateur de domaine dispose maintenant de sa propre session sur un poste client Ubuntu**
+
+Réalisé par Yaiza
