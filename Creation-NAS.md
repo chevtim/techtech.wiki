@@ -11,3 +11,5 @@
 4.	Ajoutée le nas au domain 
 5.	Crée un partage 
 6.	Crée l’arborescence 
+
+réalisée sur Timéo
