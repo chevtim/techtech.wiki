@@ -53,3 +53,5 @@ d. DNS Server: 127.0.0.1
 * 3'000 Mb
 9. Onglet réseau
 * (Après avoir mis OK, si on n'a pas de Network Device, en haut on clique dans le bouton "Add" et on ajoute un Network Device)
+
+Réalisé par Yaiza, Undarmaa
