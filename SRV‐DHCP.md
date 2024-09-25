@@ -26,7 +26,7 @@
 * Plage d'Adresses IP :
 * * Dans le champ Plage d'adresses, entrez 192.168.6.1 pour le début et 192.168.6.254 pour la fin. (Assurez-vous que l’adresse finale est après les adresses exclues). Cliquez sur Suivant.
 * Adresses Exclues :
-* * Cliquez sur Ajouter et entrez 192.168.6.1 pour le début et 192.168.6.29 pour la fin. Cliquez sur Ajouter, puis sur Suivant.
+* * Cliquez sur Ajouter et entrez 192.168.6.1 pour le début et 192.168.6.29 pour la fin. Cliquez sur Ajouter, puis sur Suivant. Faites ceci pour 192.168.6.40
 * Durée du Bail :
 * * Modifiez la durée du bail à 8 jours en utilisant le menu déroulant. Cliquez sur Suivant.
 * Configurer les Options DHCP :
