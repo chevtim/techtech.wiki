@@ -21,7 +21,7 @@
 3. Clique droit sur chaque dossier (par exemple Admission), choisis Propriétés.
 4. Va dans l’onglet Partage, clique sur Partager et ensuite sélectionner Avancé.
 5. Ajouter les groupes et mettez les permission.
-![image](https://github.com/user-attachments/assets/89ffb505-8e70-4a15-8b07-99d33738825e)
+> ![image](https://github.com/user-attachments/assets/89ffb505-8e70-4a15-8b07-99d33738825e)
 
 
 Réalisé par Undarmaa
