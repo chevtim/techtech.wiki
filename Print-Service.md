@@ -6,7 +6,7 @@
 2. Aller dans le DCHP
 3. Faites une réservation d'adresse pour l'imprimante 
 - Ici, on a mis 192.168.6.6 comme adresse IP
-- Regarder sur la feuille imprimée précédemment pour chercher l'adresse MAC de l'imprimante et la préciser dans la réservation
+- Regarder sur la feuille imprimée précédemment pour chercher l'adresse MAC de l'imprimante et la préciser dans la réservation. Choisir l'option DHCP dans le bas.
 4. Imprimer une autre feuille avec les configurations réseau pour vérifier que la machine s'est bien actualisée
 
 # Connecter l'imprimante à son PC
