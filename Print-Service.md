@@ -14,6 +14,13 @@
 6. Appuyez sur **next**
 7. Finalisez l'installation
 
+# Mettre une adresse IP fixe à l’imprimante
+1. Aller dans le DCHP
+2. Faites une réservation d'adresse pour l'imprimante 
+3. L'imprimante va imprimer va imprimer une feuille avec tout les informations
+4. Sur cette feuille se trouve la mac adresse, ajouté le dans la réservation 
+
+
 Réalisé par Undarmaa et Yaiza   
 
 
