@@ -14,7 +14,7 @@
 2. Cliquer sur "Ajouter une imprimante"
 ![image](https://github.com/user-attachments/assets/c9c2d6c8-6154-49ec-bdd5-9a9bc28cbc17)
 
-3. Choisir l'imprimante voulue et suivre les étapes
+3. Choisir l'imprimante voulue et suivre les étapes (on peut la reconnaître à son adresse MAC entre parenthèse)
 4. Imprimer!
 
 
