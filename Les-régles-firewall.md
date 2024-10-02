@@ -1,4 +1,4 @@
-# Théorie sur les règles FireWall
+# Partie théorique
 ## Fonctionnement de base
 Les firewalls agissent comme des filtres entre différents segments de réseau, en analysant les paquets de données et en décidant de les accepter, de les rejeter ou de les rediriger, selon des critères prédéfinis.
 ##  Composants d'une règle de Firewall
@@ -17,4 +17,15 @@ Chaque règle de firewall comprend plusieurs éléments :
 ## Meilleures pratiques
 - **Principe du moindre privilège** : N’autoriser que le trafic nécessaire.
 - **Bloquer par défaut** : Refuser tout le trafic par défaut, puis autoriser explicitement ce qui est requis.
-- **Surveiller et mettre à jour les règles régulièrement** : Les besoins du réseau évoluent, il est donc important de réévaluer et d’adapter les règles. 
+- **Surveiller et mettre à jour les règles régulièrement** : Les besoins du réseau évoluent, il est donc important de réévaluer et d’adapter les règles.
+# Partie pratique
+## Installions de OPNsense
+1. Faites une nouvelle VM avec l'image ISO 
+- Mémoire MiB: 3040
+- Cores: 2
+- Sockets: 2
+2. Allumer la VM
+3. Connectez-vous avec pour **login: root** et **pswd: opnsense**
+4. Sélectionnez **10** pour le firewall et l'installation va commencer
+
+5.
