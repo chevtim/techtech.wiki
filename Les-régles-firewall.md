@@ -26,6 +26,9 @@ Chaque règle de firewall comprend plusieurs éléments :
 - Sockets: 2
 2. Allumer la VM
 3. Connectez-vous avec pour **login: root** et **pswd: opnsense**
-4. Sélectionnez **10** pour le firewall et l'installation va commencer
+4. Sélectionnez **2) Set interface IP address** pour changer l'adresse Ip de l'interface
+5. Ensuite accéder l'interface web avec l'adresse marqué dans la console
+> ![image](https://github.com/user-attachments/assets/7ddf1928-03f8-48a9-b1b7-309e2c0d96cc)
+6. 
+ 
 
-5.
