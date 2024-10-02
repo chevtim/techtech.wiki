@@ -8,7 +8,7 @@
 # Si par les paramètres ça ne foncionne pas
 ! Avoir internet activé !
 1. Ouvrir le CMD
-`Get-WindowsCapability **-Name** RSAT* -Online | Add-WindowsCapability -Online`
+`Get-WindowsCapability --METTRE_NOM_DE_FONCTIONNALITE* RSAT* -Online | Add-WindowsCapability -Online`
 
 
 
