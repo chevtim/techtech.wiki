@@ -27,4 +27,4 @@ dans "Afficher le nom de votre PC"
 
 
 
-_Réalisé Yaiza Louzan et Timéo Chevalier_
+_Réalisé Timéo Chevalier et Yaiza Louzan_
