@@ -23,4 +23,4 @@ J'ai mis en place une redondance pour le serveur **DHCP** afin que, si le serveu
 
 ---
 
-Cette version corrige certaines fautes et clarifie les étapes. Tout semble en ordre pour la configuration du failover DHCP.
+Réalisée par Timéo 
