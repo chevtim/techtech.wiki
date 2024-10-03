@@ -1,4 +1,6 @@
-Voici une version reformulée :
+## introduction : 
+
+J'ai fait une agrégations pour de la redondance des câbles et augmentée le débit des ports en passant de 1 Gigabits par seconde a 4    
 
 # Configuration de LACP
 
