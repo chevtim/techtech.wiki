@@ -24,6 +24,6 @@ Chaque règle de firewall comprend plusieurs éléments :
 2. Aller dans **Network -> Firewall**
 > ![image](https://github.com/user-attachments/assets/62ac72ac-7ccb-43e6-9d40-6dd978e040ff)
 3. Dans la section Traffic Rules 
-
+4. 
 
 
