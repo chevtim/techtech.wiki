@@ -19,16 +19,11 @@ Chaque règle de firewall comprend plusieurs éléments :
 - **Bloquer par défaut** : Refuser tout le trafic par défaut, puis autoriser explicitement ce qui est requis.
 - **Surveiller et mettre à jour les règles régulièrement** : Les besoins du réseau évoluent, il est donc important de réévaluer et d’adapter les règles.
 # Partie pratique
-## Installions de OPNsense
-1. Faites une nouvelle VM avec l'image ISO 
-- Mémoire MiB: 3040
-- Cores: 2
-- Sockets: 2
-2. Allumer la VM
-3. Connectez-vous avec pour **login: root** et **pswd: opnsense**
-4. Sélectionnez **2) Set interface IP address** pour changer l'adresse Ip de l'interface
-5. Ensuite accéder l'interface web avec l'adresse marqué dans la console
-> ![image](https://github.com/user-attachments/assets/7ddf1928-03f8-48a9-b1b7-309e2c0d96cc)
-6. 
- 
+## Configuration
+1. Aller dans l'interface du routeur
+2. Aller dans **Network -> Firewall**
+> ![image](https://github.com/user-attachments/assets/62ac72ac-7ccb-43e6-9d40-6dd978e040ff)
+3. Dans la section Traffic Rules 
+
+
 
