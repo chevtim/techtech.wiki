@@ -21,5 +21,5 @@ Vérifiez ceci dans tous les serveurs que vous voulez contrôler à distance.
 
 
 
-
+S'il y a des problèmes, essayez de supprimer et réinstaller les produits RSAT ou vérifier si le compte que vous utilisez soit 
 _Réalisé par Yaiza Louzan_
