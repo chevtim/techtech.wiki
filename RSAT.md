@@ -1,3 +1,11 @@
+# A faire en premier
+Dans le serveur, on va aller dans le Gestionnaire de serveur et dans le menu gauche, dans l'onglet "Serveur local" on va chercher la partie "Serveur à distance" et on va l'activer s'il est désactivé.
+
+![image](https://github.com/user-attachments/assets/79ee2a71-82de-4407-ada3-c65de9482713)
+
+Vérifiez ceci dans tous les serveurs que vous voulez contrôler à distance.
+
+
 # Comment configurer les RSAT?
 ! Avoir internet activé !
 1. Aller dans les paramètres
