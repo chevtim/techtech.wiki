@@ -4,7 +4,7 @@
 ## SRV-DHCP
 - 192.168.6.3
 
-## SRVWINDOWS-BACKUP
+## SRV-DC-2
 - 192.168.6.4
 
 ## SRV-NAS-1
@@ -31,7 +31,5 @@
 ## SRV-DB-1
 - 192.168.6.40
 
-## SRV-WEB-1
-- 192.168.6.42
 
-Réalisé par Yaiza, Timéo, Undarmaa
+Réalisé par Yaiza, Timéo
