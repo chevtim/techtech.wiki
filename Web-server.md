@@ -6,7 +6,8 @@ IP : 192.168.6.6
 Choisir vos préférences puis cocher web server:
 ![image](https://github.com/user-attachments/assets/65433283-45f6-4904-9d6f-cd462f04ab2d)
 
-# Installation Apache
+# Héberger un site web HTML/CSS
+## Installation Apache
 1. Mettre à jour la VM
 `sudo apt update`
 2. Installer apache
@@ -21,4 +22,7 @@ Aller dans une page web et taper "http://localhost". La page suivante devrait ap
 ![image](https://github.com/user-attachments/assets/776aa3df-9880-4e02-a96f-8733d9e2b818)
 
 
-_Réalisé par Yaiza Louzan_
+## Placer le site dans le répertoire approprié
+
+
+_Réalisé par Yaiza Louzan, documentation en cours_
