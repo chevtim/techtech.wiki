@@ -18,9 +18,11 @@ Vérifiez ceci dans tous les serveurs que vous voulez contrôler à distance.
 1. Ouvrir le CMD
 `Get-WindowsCapability -METTRE_NOM_DE_FONCTIONNALITE RSAT* -Online | Add-WindowsCapability -Online`
 
-
-
-
 S'il y a des problèmes, essayez de supprimer et réinstaller les produits RSAT ou vérifier si le compte que vous utilisez ait les autorisations nécessaires.
+
+# Problème avec WinRM
+![image](https://github.com/user-attachments/assets/85c870af-ff29-46e2-8470-4fd104a174ca)
+
+
 
 _Réalisé par Yaiza Louzan_
