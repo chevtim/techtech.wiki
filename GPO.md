@@ -8,4 +8,5 @@ Pour ajouter une GPO sur Windows Server:
 
 5. "Add" et ajouter les administrateurs
 
-Réalisé par Yaiza
+Réalisé par Yaiza et Timéo
+
