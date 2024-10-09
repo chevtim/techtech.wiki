@@ -6,7 +6,7 @@
 > <img src="https://github.com/user-attachments/assets/08694ce8-03ec-45f7-b128-dbb46371c939" alt="Schéma réseau" width="300">
 ## Paramètres de configuration
 En regardant la page de configuration, nous pouvons voir principalement trois paramètres qui peuvent être définis :
-* **Input (entrée
+* **Input (entrée)**
 * **Output (sortie)**
 * **Forward (avant)**
 ### Options disponibles pour chaque paramètre :
@@ -27,7 +27,8 @@ En regardant la page de configuration, nous pouvons voir principalement trois pa
 5. Faites la même chose pour **IOTzones**
 ## Applications des règées pour les zones
 ### Zone WAN
-Nous n'avons pas vraimenr besoin de changer quoi que ce soit. Nous voulons rejeter le trafic entrant.
+Nous n'avons pas vraiment besoin de changer quoi que ce soit. 
+1. Rejeter le trafic entrant.
 ### Zone LAN
 Les trois valeurs sont définies pour accepter. Il n'y qu'une chose à savoir en ce qui concerne les paramètres de transfert.
 1. cliquer sur **Edit**
