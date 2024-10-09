@@ -22,7 +22,4 @@ Aller dans une page web et taper "http://localhost". La page suivante devrait ap
 ![image](https://github.com/user-attachments/assets/776aa3df-9880-4e02-a96f-8733d9e2b818)
 
 
-## Placer le site dans le répertoire approprié
-
-
-_Réalisé par Yaiza Louzan, documentation en cours_
+_Réalisé par Yaiza Louzan_
