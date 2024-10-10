@@ -10,6 +10,12 @@
 ## SRV-NAS-1
 - 192.168.6.5
 
+## Imprimante (anciennement) 
+- 192.168.6.6
+
+## SRV-SAVE
+- 192.168.6.7
+
 ## Access Point
 - 192.168.6.10
 
