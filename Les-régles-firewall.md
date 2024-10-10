@@ -25,7 +25,7 @@ En regardant la page de configuration, nous pouvons voir principalement trois pa
 3. Créer deux autres zones en cliquant sur **ADD**
 4. Appeler le premier **GuestZone** et cliquer sur **Save**
 5. Faites la même chose pour **IOTzones**
-## Applications des règées pour les zones
+## Applications des règles pour les zones
 ### Zone WAN
 Nous n'avons pas vraiment besoin de changer quoi que ce soit. 
 1. Rejeter le trafic entrant.
@@ -96,7 +96,7 @@ Nous disons simplement au routeur de masquer tout ce qui sort sur Internet avec 
 ## Test LAN
 - L'accès à internet
 - Faire un ping du WAN -> doivent pouvoir se communiquer entre 
-# Valider
+### **Valider le travail sur routeur de test pour le faire sur le vrai**
 
 Réalisé par Undarmaa
 
