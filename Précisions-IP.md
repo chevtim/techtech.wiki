@@ -10,7 +10,7 @@
 ## SRV-NAS-1
 - 192.168.6.5
 
-## Imprimante (anciennement) 
+## SRV-WEB
 - 192.168.6.6
 
 ## SRV-SAVE
