@@ -57,8 +57,48 @@ Nous disons simplement au routeur de masquer tout ce qui sort sur Internet avec 
 1. Dans **General Settings ** cochez toutes les cases **Masquerading**
 2. **Save&Apply**
 ## Ajouter les interfaces
+### Guest
 1. Cliquez sur **Network**, puis **Interfaces**
+2. Ajouter une nouvelle interfaces en appuyant sur **Add new interface**
+3. Mettez les informations suivante : 
+![image](https://github.com/user-attachments/assets/51e7013a-b5de-4a9d-a2f2-dc8cc8b732bd)
+4. Faites **Create interface**
+6. Mettez les informations suivantes : 
+- IPv4 adress : **192.168.2.1**
+- IPv4 netmask : **255.255.255.0**
+- Firewall Setting : 
+> ![image](https://github.com/user-attachments/assets/076daade-aeaf-4d5b-98b3-5f067ff43dd8)
+- Vérifier que le DHCP est activé 
+> ![image](https://github.com/user-attachments/assets/53145de2-5652-4367-884f-3c17720b836b)
+### IOT
+1. Faites les mêmes choses mais mettez lui une adresse **192.168.3.1**
+2. Pour finir faites **Save&Apply**
+## Ajouter les interfaces Wi-Fi
+### Guest
+1. Cliquer sur **Network**-> **Wireless**
+2. Cliquer Add sur la carte réseau Wifi de 2,4 GHz
+3. Sous **ESSID** tapez **WLAN-TECHTECH-GUEST**
+4. Sélectionner **GUEST** pour le **Network**
+5. Dans l'onglet **MAC-Filter** sélectionner **disable**
+6. Faites Save&Apply
+### Lan
+1. Faites la même chose pour le LAN
+2. Nommez le WLAN-TECHTECH-LAM
+3. Dans l'onglet **Wireless Security** sélectioner **WPA2-PSK (strong security)**
+5. Mettez lui en mot de passe : **Admlocal1**
+# Faire les tests
+1. Connecter le routeur au wifi du l'école avec une câble RJ45
+## Test Guest
+2. Depuis un pc vérifier : 
+- L'accés à internet
+- Son adresse IP -> il doit être en 192.168.2.x
+- Faire un ping du WAN 192.168.1.1 -> ils doivent pas communiquer ensemble
+## Test LAN
+- L'accès à internet
+- Faire un ping du WAN -> doivent pouvoir se communiquer entre 
+# Valider
 
+Réalisé par Undarmaa
 
 
 
