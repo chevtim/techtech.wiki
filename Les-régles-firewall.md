@@ -39,8 +39,9 @@ Nous voulons pas que nos invités ouvrent la page Web de la configuration du rou
 1. Cliquer sur **Edit **
 2. mettez **reject** à l'**Input**
 3. Sous **Allow forward to destination zones** cochez wan et wan6
+> ![image](https://github.com/user-attachments/assets/9c9e489c-a25a-478c-8cad-9b21076738cc)
 4. **Save** et faites **save&apply**
-### Exceptions pour le Guest
+# Exceptions pour le Guest
 Comme nous refusons l'accès au routeur lui-même, un client du réseau invité est bloqué de deux services essentiels: 
 * DNS
 *DHCP : l'adresse doit etre fourni de manoère transparente par le seveur DHCP sur le routeur.
