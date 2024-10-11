@@ -2,7 +2,7 @@
 ## Configuration de Sécurité Réseau
 * Personne ne devrait accéder à l'un de nos réseaux à partir de l'interface WAN. Nos clients doivent pouvoir naviguer sur Internet, ils doivent donc pouvoir accéder à la WAN mais ils ne doivent aller nulle part ailleurs car nous voulons pas que les clients parcourent notre réseau interne. 
 * Mes appareils IOT ne doivent en aucun cas pouvoir sortir. Je ne veux pas que ces appareils téléphone au fournisseur. Ils doivent donc être confinés dans leur zone.
-* Les personnes dans le LAN interne devraient pouvoir naviguer sur internet et elles devraient pouvoir naviguer dasn la zone IOT, par exemple les interfaces WEB de la caméra qui se trouve dans la zone IOT, etc.
+* Les personnes dans le LAN interne devraient pouvoir naviguer sur internet et elles devraient pouvoir naviguer dans la zone IOT, par exemple les interfaces WEB de la caméra qui se trouve dans la zone IOT, etc.
 > <img src="https://github.com/user-attachments/assets/08694ce8-03ec-45f7-b128-dbb46371c939" alt="Schéma réseau" width="300">
 ## Paramètres de configuration
 En regardant la page de configuration, nous pouvons voir principalement trois paramètres qui peuvent être définis :
