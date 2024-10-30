@@ -97,9 +97,21 @@ Nous disons simplement au routeur de masquer tout ce qui sort sur Internet avec 
 ## Test LAN
 - L'accès à internet
 - Faire un ping du WAN -> doivent pouvoir se communiquer entre 
-### **Valider le travail sur routeur de test pour le faire sur le vrai**
+# Faire la migration sur le routeur principale ## Sauvegarde de la configuration du routeur principal
+1. Connectez-vous à l'interface web du routeur principal.
+2. Allez dans **System **-> ****Backup / Flash Firmware.**
+3. Cliquez sur **Generate ****Archive **pour télécharger la configuration actuelle sur votre ordinateur
+## Restaurer la sauvegarde sur le routeur de test
+1. Connectez-vous à l'interface web du routeur de test.
+2. Allez dans **System -> Backup / Flash Firmware**.
+3. Cliquez sur Restore Backup ou un bouton similaire, puis sélectionnez le fichier de sauvegarde que vous avez téléchargé depuis le routeur principal.
+Suivez les instructions à l'écran pour restaurer la configuration.
+## Refaire la configuration des régles firewall
+- Quand c'est fait il faut faire des tests pour valider que ça fonctionne
+- Si oui, mettre le routeur dans le réseau de techtech -> ne pas oublier d'enlever l'acces point 
 
 Réalisé par Undarmaa
+
 
 
 
