@@ -19,7 +19,7 @@
 ## MYSQL
 - 192.168.6.8
 
-## WORDPRESS
+## WIREGUARD
 - 192.168.6.9
 
 ## Access Point
