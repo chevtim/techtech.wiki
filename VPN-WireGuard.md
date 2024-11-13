@@ -74,13 +74,16 @@ Qui devra nous donner ceci:
 9. Sélectionner un DNS (ici, current system resolvers) -> y
 10. Choisir si on veut les mises à jour automatiques ou non -> y
 11. Presser n'importe quelle touche
+    Ici, on aura un QR Code. Scannez-le avec l'application WireGuard pour pouvoir accéder au VPN
+
+![image](https://github.com/user-attachments/assets/56c8a825-fc43-4443-8608-f753e43dab13)
+
+
 12. Configurer wireguard 
-    1.  Mettre la commande `sudo apt install wireguard`
-13. 
-    
+    1.  Mettre la commande `sudo apt install wireguard`    
 
 # Liens utiles
-- Tutoriel youtube: https://youtu.be/i0YjvtZ4nMI?si=wQk9L-Zq34KRR8Vs
+- Tutoriel youtube: https://www.youtube.com/watch?v=i0YjvtZ4nMI
 - Page GitHub de l'installation: https://github.com/Nyr/wireguard-install
 - Proxmox OpenVPN: https://pve.proxmox.com/wiki/OpenVPN_in_LXC
 - Wineguard officiel: https://www.wireguard.com/install/
