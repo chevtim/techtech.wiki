@@ -74,7 +74,7 @@ Qui devra nous donner ceci:
 9. Sélectionner un DNS (ici, current system resolvers) -> y
 10. Choisir si on veut les mises à jour automatiques ou non -> y
 11. Presser n'importe quelle touche
-    Ici, on aura un QR Code. Scannez-le avec l'application WireGuard pour pouvoir accéder au VPN
+    Ici, on aura un QR Code. Scannez-le avec l'application WireGuard pour pouvoir accéder au VPN (en étant connecté au WiFi de l'entreprise)
 
 ![image](https://github.com/user-attachments/assets/56c8a825-fc43-4443-8608-f753e43dab13)
 
