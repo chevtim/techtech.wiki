@@ -76,7 +76,7 @@ Qui devra nous donner ceci:
 11. Presser n'importe quelle touche
     Ici, on aura un QR Code. Scannez-le avec l'application WireGuard pour pouvoir accéder au VPN (en étant connecté au WiFi de l'entreprise)
 
-![image](https://github.com/user-attachments/assets/56c8a825-fc43-4443-8608-f753e43dab13)
+![image](https://github.com/user-attachments/assets/069aaa03-9884-432a-bd70-ae707004b2fb)
 
 
 12. Configurer wireguard 
