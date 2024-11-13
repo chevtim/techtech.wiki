@@ -9,15 +9,6 @@
 4. Avoir une politique de mot de passe
 5. Changer les mot de passe assez souvent (min. tous les 6 mois)
 
-
-# Le mot de passe devrait contenir au minimum :
-
-- 12 caractères
-- 1 caractère spécial
-- 1 majuscule
-- 1 minuscule
-- 1 numéro
-
 # Politique de mot de passe TechTech
 
 ## Le mot de passe devrait contenir au minimum :
