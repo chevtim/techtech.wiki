@@ -1,30 +1,20 @@
 # Installation de Squid
-1. Aller dans l'invite de commande et connectez-vous via SSH -> **ssh root@192.168.6.1**
-2. Exécutez les commandes suivantes :
-- **opkg update**
-- **opkg install squid**
-3. Ouvrez le fichier de configuration
-- vi /etc/squid/squid.conf
-## Configurer le Proxy
-Ajoutez la ligne suivante pour que Squid écoute sur le port 3128 
-- **http_port 3128 intercept**
-- **intercept**:  c'est pour activer le proxy transparent
-## Configurer le filtrage web
-Ajouter une ACL pour bloquer le site crazygame.com 
-- **# Bloquer le site crazygame.com**
-- **acl crazy_game dstdomain .crazygame.com**
-- **http_access deny crazy_game**
-## Sauvegarde les modifications
-Pour enregistrer et quitter dans vi, appuyez sur Échap, puis tapez :wq et appuyez sur Entrée.
-## Redémarrer le service Squid
-Après avoir effectué les modifications, redémarrez le service Squid pour appliquer les changements : 
-- **/etc/init.d/squid restart**
-## Test
-Tester l'accès au site : 
-- Ouvrez un navigateur et essayez d'accéder à crazygame.com. Vous devriez voir un message d'erreur indiquant que l'accès est interdit.
-![image](https://github.com/user-attachments/assets/c4de45aa-96ea-4ebf-8979-63717d1ffc82)
-
-## Mettre en place sur le routeur principal
+1. Dans l'interface du routeur aller dans **System -> software** et installé les trois paquets :
+> ![image](https://github.com/user-attachments/assets/4dd1895d-e6d9-4422-98c9-19553f5619f2)
+ 
+# Configurer le routeur pour utiliser le proxy Squid
+1. **Network -> Firewall -> Port Forwards -> ADD**
+2. Ensuite mettez les informations suivantes
+> ![image](https://github.com/user-attachments/assets/22f4bf4b-9455-4959-bdd2-43efd24b9029)
+3. Puis dans la page **Advenced Settings** 
+> ![image](https://github.com/user-attachments/assets/a5bb47e2-2e84-4980-9111-ed4dd0568fd4)
+4. Faites **Save & Apply**
+5. Activer le proxy sur votre pc
+> ![image](https://github.com/user-attachments/assets/4c44be81-3466-49fb-a64b-ee9c8a053588)
+# Bloquer des sites 
+1. Aller dans **services -> Squid -> Advenced setting** 
+2. Au tout début des régles ACL insérer ceci : 
+- **acl blocked_sites dstdomain soundcloud.com spotify.com deezer.com pandora.com applemusic.com last.fm shazam.com**
+- **http_access deny blocked_sites**
 
 Réalisé par Undarmaa
-
