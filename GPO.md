@@ -23,6 +23,8 @@ Définissez les valeurs souhaitées pour Durée de verrouillage des comptes, Ré
 
 ![Capture d'écran 2024-11-14 095909](https://github.com/user-attachments/assets/daebf58f-b31f-4687-9086-236fc317edb6)
 
+# Source
+https://www.lecoindunet.com/gpo-les-plus-utilisees#h-1-politique-de-mots-de-passe
 
 _Réalisé par Yaiza et Timéo_
 
