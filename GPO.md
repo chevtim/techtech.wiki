@@ -23,8 +23,26 @@ Définissez les valeurs souhaitées pour Durée de verrouillage des comptes, Ré
 
 ![Capture d'écran 2024-11-14 095909](https://github.com/user-attachments/assets/daebf58f-b31f-4687-9086-236fc317edb6)
 
+# Logiciel
+Commencez par vous rendre dans la console de Gestion des stratégies de groupe. Rendez-vous dans le domaine concerné puis sous l’onglet Action, cliquez sur Créer un objet GPO dans ce domaine, et le lier ici… 
+
+Dans la fenêtre qui s’ouvre, donnez un nom à votre GPO puis validez avec OK.
+
+Dans la liste des GPO, faîtes une clic-droit sur celle nouvellement créée puis sur Modifier…
+
+Suivez l’arborescence suivante : Configuration ordinateur > Stratégies > Paramètres du logiciel > Installation de logiciel puis sous l’onglet Action cliquez sur Nouveau puis Package…
+
+Dans la fenêtre d’ajout du nouveau package, commencez par sélectionner le package au format *.msi . Il est préférable d’ajouter un fichier de package disponible sur un emplacement réseau.
+
+Ensuite, il convient de choisir le type de déploiement. Deux options s’offrent à vous : Attribué ou Avancé. L’option Attribué vous permet de déployer le logiciel directement tandis que l’option Avancé vous propose de régler certains paramètres.
+
+Le package va alors s’importer. Attention, cette action peut être longue et donner l’impression que la fenêtre est figée.
+
+Une fois l’importation terminée, le logiciel est dans la liste. Vous pouvez modifier les paramètres de déploiement en double-cliquant sur le nom du package.
+
 # Source
 https://www.lecoindunet.com/gpo-les-plus-utilisees#h-1-politique-de-mots-de-passe
+https://www.lecoindunet.com/gerer-logiciels-gpo#h-installer-un-logiciel-en-gpo
 
 _Réalisé par Yaiza et Timéo_
 
